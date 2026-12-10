@@ -1,6 +1,6 @@
 # AWS DevOps Infrastructure Lab
 
-[![Validate](https://github.com/estennio/aws-devops-infrastructure-lab/actions/workflows/validate.yml/badge.svg)](https://github.com/estennio/aws-devops-infrastructure-lab/actions/workflows/validate.yml)
+[![Validate](https://github.com/yuristenio/aws-devops-infrastructure-lab/actions/workflows/validate.yml/badge.svg)](https://github.com/yuristenio/aws-devops-infrastructure-lab/actions/workflows/validate.yml)
 
 A small, fully Terraform-managed AWS stack that serves a static site over HTTPS, with keyless GitHub Actions deployment and rollback.
 

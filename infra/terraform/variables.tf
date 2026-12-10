@@ -162,7 +162,7 @@ variable "enable_bootstrap" {
 variable "bootstrap_repository_url" {
   description = "Public Git repository used by first-boot configuration."
   type        = string
-  default     = "https://github.com/estennio/aws-devops-infrastructure-lab.git"
+  default     = "https://github.com/yuristenio/aws-devops-infrastructure-lab.git"
 
   validation {
     condition = can(regex(
@@ -218,7 +218,7 @@ variable "additional_tags" {
 variable "github_repository" {
   description = "GitHub repository (owner/name) allowed to assume the deployment role through OIDC."
   type        = string
-  default     = "estennio/aws-devops-infrastructure-lab"
+  default     = "yuristenio/aws-devops-infrastructure-lab"
 
   validation {
     condition     = can(regex("^[0-9A-Za-z_.-]+/[0-9A-Za-z_.-]+$", var.github_repository))
